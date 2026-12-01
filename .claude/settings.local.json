@@ -1,0 +1,10 @@
+{
+  "enabledMcpjsonServers": [
+    "graft"
+  ],
+  "permissions": {
+    "allow": [
+      "Bash(grep -n \"persist\\\\|saveTranscript\\\\|loadTranscript\\\\|transcript\" src/core/Agent.cpp | head -30; grep -rn \"ctest\\\\|add_test\" tests/unit/unit.cmake tests/itest.cmake tests/remote/remote.cmake | head; ls ~/.local/share/Orchestrator/Orchestrator 2>/dev/null | head -20)"
+    ]
+  }
+}

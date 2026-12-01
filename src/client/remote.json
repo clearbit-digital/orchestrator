@@ -1,0 +1,92 @@
+{
+    "_comment": [
+        "orch-proxygen config (tools/proxygen). Every QML class of the core gets a UI-side proxy.",
+        "lazyModels: rows are sent only to UIs that subscribe (RemoteClient prefetches them in the background).",
+        "local: invokables answered by the UI itself from its mirror (src/client/LocalImpl.cpp), no round trip.",
+        "localWrite: property setters with a hand-written UI side (LocalImpl.cpp).",
+        "cached: read-only invokables whose answers are reused while nothing came from or went to the server (at most 250 ms): one binding pass asking the same thing many times costs one round trip."
+    ],
+    "lazyModels": [
+        "TranscriptModel"
+    ],
+    "local": {
+        "AppController": [
+            "agentById",
+            "copyToClipboard",
+            "homePath",
+            "shortenPath",
+            "directoryExists"
+        ],
+        "AgentListModel": [
+            "at",
+            "indexOf",
+            "childrenOf"
+        ],
+        "TranscriptModel": [
+            "get",
+            "indexOfId"
+        ],
+        "CommsModel": [
+            "get"
+        ],
+        "SpawnQueue": [
+            "get",
+            "pendingFor"
+        ],
+        "Goals": [
+            "goal",
+            "goalForAgent"
+        ]
+    },
+    "localWrite": {
+        "AppController": [
+            "currentAgent"
+        ]
+    },
+    "cached": {
+        "AppController": [
+            "setting",
+            "favouriteModels",
+            "modelTier",
+            "tieredModels",
+            "workerModelMenu",
+            "recentDirectories",
+            "modelsFor",
+            "permissionModesFor",
+            "supportsAutoMode",
+            "effortLevels",
+            "defaultEffort",
+            "defaultPermissionMode",
+            "terminalEnvironment"
+        ],
+        "Workspace": [
+            "projectContext",
+            "projectFor",
+            "projectDefaults",
+            "gitBranch",
+            "workflow",
+            "expert",
+            "productFor",
+            "screenshotDir",
+            "screenshots"
+        ],
+        "Backlogs": [
+            "backlog",
+            "items"
+        ],
+        "TranscriptModel": [
+            "changedFiles"
+        ],
+        "Approvals": [
+            "policy"
+        ],
+        "PowerManager": [
+            "lastOptions"
+        ],
+        "Boxes": [
+            "boxFor",
+            "nameFor",
+            "bypassInBox"
+        ]
+    }
+}

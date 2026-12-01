@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Orchestrator
+GenericName=Agentic programming
+Comment=Run and orchestrate Claude Code and Command Code agents
+Exec=orchestrator
+Icon=orchestrator
+Terminal=false
+Categories=Development;IDE;
+StartupWMClass=orchestrator

@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.21)
+project(webview_probe CXX)
+set(CMAKE_AUTOMOC ON)
+find_package(Qt6 REQUIRED COMPONENTS Quick WebEngineQuick Test)
+add_executable(probe src/main.cpp)
+target_link_libraries(probe Qt6::Quick Qt6::WebEngineQuick Qt6::Test)

@@ -1,0 +1,11 @@
+# graft's local graph cache — regenerable, not committed (run `graft build`).
+/graft/
+/build*/
+/dist/
+
+# Local install snapshots and the webview probe's downloaded SDK/toolchain.
+/.install-backup/
+/webview-probe/build/
+/webview-probe/pkgs/
+/webview-probe/root/
+/webview-probe/out.log
